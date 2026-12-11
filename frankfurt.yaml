@@ -268,3 +268,15 @@ dn42_peers:
     bgp:
       asn: '4242420125'
       session: 'mp'
+
+  - name: 'fsn1.dn42.sidereal.ca'
+    contacts: 'dn42@sidereal.ca'
+    wireguard:
+      endpoint_address: 'fsn1.dn42.sidereal.ca'
+      endpoint_port: '21732'
+      public_key: 'Lqmjk6hqNdReob93K6iYnzwvbWadJKaT/cL96ij2Fm4='
+    address:
+      ipv6: 'fe80::2016'
+    bgp:
+      asn: '4242422016'
+      session: 'mp'
