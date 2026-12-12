@@ -129,3 +129,15 @@ dn42_peers:
     bgp:
       asn: '4242421240'
       session: 'mp'
+
+  - name: 'lon1.dn42.sidereal.ca'
+    contacts: 'dn42@sidereal.ca'
+    wireguard:
+      endpoint_address: 'lon1.dn42.sidereal.ca'
+      endpoint_port: '21732'
+      public_key: 'IsuXPz73qeUi+HfGlkkJnPxSqQKd5drx2dkjuHuuL1k='
+    address:
+      ipv6: 'fe80::2016'
+    bgp:
+      asn: '4242422016'
+      session: 'mp'
