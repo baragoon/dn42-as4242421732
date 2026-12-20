@@ -154,9 +154,9 @@ dn42_peers:
   - name: 'omekoos'
     contacts: 'kuberkoos@gmail.com'
     wireguard:
-      endpoint_address: '2a02:a45c:9352:edcb::'
+      endpoint_address: '2a02:a45c:9352:edcb::1'
       endpoint_port: '23141'
-      public_key: 'nnvCZ399aKs5MefehnQz7emkEbZHEEPL+tdd5yupLlM='
+      public_key: '6sdCUcK38KTS5TYdbvTEBu259uXN5N5FOSujWNNPWFA='
     address:
       ipv6: 'fe80::3171'
     bgp:
