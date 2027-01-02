@@ -11,6 +11,6 @@ jobs:
       - name: checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: lint yaml files
-        uses: owenlamont/ryl-action@e38065f4669053e26e8d9d2415ca249a9cc55809 # v0.31.0
+        uses: owenlamont/ryl-action@2d222db628704481dbdcf0fe08e480bb1470873f # v0.32.0
         with:
           args: check .
